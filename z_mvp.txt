@@ -1,0 +1,62 @@
+ToDo List MVP v1.0
+
+[/] Project Setup
+  [/] Create index.html
+  [/] Create style.css
+  [/] Create script.js
+
+[/] UI
+  [/] Add Page Title
+  [/] Add Input Field
+  [/] Add Add Task Button
+  [/] Add Task List Container
+
+[/] Add Task
+  [/] Read Input Value
+  [/] Create Task Item
+  [/] Display Task on Screen
+  [/] Clear Input After Add
+
+[/] Complete Task
+  [/] Add Checkbox
+  [/] Toggle Completed State
+  [/] Strike Through Completed Task
+
+[/] Delete Task
+  [/] Add Delete Button
+  [/] Remove Selected Task
+
+[/] Basic Styling
+  [/] Center Container
+  [/] Style Input & Button
+  [/] Style Task Items
+  [/] Responsive Layout
+
+[/] Testing
+  [/] Add Multiple Tasks
+  [/] Complete Tasks
+  [/] Delete Tasks
+  [/] Check Empty Input
+  
+ToDo List MVP v1.1
+
+[] Better UI
+  [] Add Hover Effect to Task
+  [] Better Buttons
+  [] Better Checkbox Style
+  [] Empty State Message
+
+[] Better UX
+  [] Add Task Using Enter Key
+  [] Auto Focus Input
+  [] Auto Scroll to New Task
+
+[] Task Counter
+  [] Total Tasks
+  [] Completed Tasks
+  [] Remaining Tasks
+
+[] Validation
+  [] Prevent Duplicate Tasks
+  [] Prevent Very Long Tasks
+  [] Show Validation Message
